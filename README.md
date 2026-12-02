@@ -24,7 +24,7 @@
 name: Rishit Dev O
 username: "@Rish-2006"
 location: India 🇮🇳
-current_focus: Full-Stack Web Development
+current_focus: Full-Stack Development & AI/ML
 currently_learning: System Design & Cloud Architecture
 fun_fact: I debug with console.log and I'm not ashamed 😄
 motto: "Push yourself, because no one else is going to do it for you."
@@ -34,10 +34,10 @@ motto: "Push yourself, because no one else is going to do it for you."
   <summary><b>⚡ Click to expand: My Developer Philosophy & Goals</b></summary>
   <br>
   <ul>
-    <li>🔭 <b>Building:</b> Scalable full-stack web apps with React, Node.js, Express, and Firebase.</li>
-    <li>🌱 <b>Exploring:</b> System Design, Cloud Architecture, and automated CI/CD workflows.</li>
-    <li>🤝 <b>Open to:</b> Collaborating on open-source projects and innovative software tools.</li>
-    <li>💬 <b>Ask me about:</b> C, C++, Java, Python, JavaScript, and Full-Stack Development.</li>
+    <li>🔭 <b>Building:</b> Scalable full-stack applications and AI-powered tools.</li>
+    <li>🌱 <b>Exploring:</b> System Design, Cloud Architecture, and Open-Source ecosystems.</li>
+    <li>🤝 <b>Open to:</b> Collaborating on hackathons, open-source repositories, and web/AI projects.</li>
+    <li>💬 <b>Ask me about:</b> C, C++, Java, Python, JavaScript, React, and Node.js.</li>
   </ul>
 </details>
 
@@ -81,39 +81,23 @@ motto: "Push yourself, because no one else is going to do it for you."
 ## 📊 GitHub Analytics & Streak
 
 <p align="center">
-  <img height="175em" src="https://vercel.app" alt="GitHub Stats" />
-  <img height="175em" src="https://vercel.app" alt="Top Languages" />
-</p>
-
-<p align="center">
   <img src="https://demolab.com" alt="GitHub Streak" />
 </p>
-
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <a href="https://github.com">
-    <img src="https://vercel.app" alt="GitHub Trophies" />
-  </a>
-</p>
-
----
-
-## 📈 Activity Graph & Contribution Snake
 
 <p align="center">
   <img src="https://vercel.app" alt="Contribution Graph" />
 </p>
 
-<details open>
-  <summary><b>🐍 Click to toggle: Contribution Snake Animation</b></summary>
-  <br>
-  <p align="center">
-    <img src="https://vercel.app" alt="GitHub Contribution Snake" />
-  </p>
-</details>
+---
+
+## 🏆 Milestones & Highlights
+
+| Category | Achievement / Focus |
+| :--- | :--- |
+| 🏆 **Competitive Programming** | ICPC Amritapuri Regionalist (Cleared Preliminary Round) |
+| 🌟 **Community & Leadership** | Google Gemini Student Ambassador & Open Source Contributor (GSSoC) |
+| 🧠 **AI & Machine Learning** | Building Trajectory Prediction Models & Autonomous AI Agents |
+| 💻 **Full-Stack Engineering** | React, Node.js, Express, Firebase & Cloud Deployments |
 
 ---
 
@@ -141,3 +125,4 @@ motto: "Push yourself, because no one else is going to do it for you."
   <br>
   <b>💡 "The best way to predict the future is to create it."</b>
 </div>
+s
