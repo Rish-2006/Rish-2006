@@ -1,19 +1,18 @@
 <div align="center">
-  <img src="https://vercel.app" width="100%"/>
 
-  <a href="https://git.io">
-    <img src="https://demolab.com" alt="Typing SVG" />
-  </a>
+```text
+██████╗ ██╗███████╗██╗  ██╗██╗████████╗    ██████╗ ███████╗██╗   ██╗     ██████╗ 
+██╔══██╗██║██╔════╝██║  ██║██║╚══██╔══╝    ██╔══██╗██╔════╝██║   ██║    ██╔═══██╗
+██████╔╝██║███████╗███████║██║   ██║       ██║  ██║█████╗  ██║   ██║    ██║   ██║
+██╔══██╗██║╚════██║██╔══██║██║   ██║       ██║  ██║██╔══╝  ╚██╗ ██╔╝    ██║   ██║
+██║  ██║██║███████║██║  ██║██║   ██║       ██████╔╝███████╗ ╚████╔╝     ╚██████╔╝
+╚═╝  ╚═╝╚═╝╚══════╝╚═╝  ╚═╝╚═╝   ╚═╝       ╚═════╝ ╚══════╝  ╚═══╝       ╚═════╝ 
+```
 
-  <p align="center">
-    <img src="https://komarev.com" alt="Profile Views" />
-    <a href="https://github.com">
-      <img src="https://shields.io" alt="Followers" />
-    </a>
-    <a href="https://github.com">
-      <img src="https://shields.io" alt="Stars" />
-    </a>
-  </p>
+### 🚀 Passionate Coder | Full-Stack & AI Builder | Lifelong Learner
+
+**[🌐 Portfolio & Repos](https://github.com)** • **[💼 LinkedIn](https://linkedin.com)** • **[📸 Instagram](https://instagram.com)** • **[💬 WhatsApp](https://wa.me)** • **[📧 Email](mailto:rishitedu5@gmail.com)**
+
 </div>
 
 ---
@@ -24,105 +23,95 @@
 name: Rishit Dev O
 username: "@Rish-2006"
 location: India 🇮🇳
-current_focus: Full-Stack Development & AI/ML
+education: Computer Science & Engineering
+current_focus: Full-Stack Web Development & AI/ML
 currently_learning: System Design & Cloud Architecture
 fun_fact: I debug with console.log and I'm not ashamed 😄
 motto: "Push yourself, because no one else is going to do it for you."
 ```
 
-<details>
-  <summary><b>⚡ Click to expand: My Developer Philosophy & Goals</b></summary>
+<details open>
+  <summary><b>⚡ Click to toggle: Developer Philosophy & Current Focus</b></summary>
   <br>
-  <ul>
-    <li>🔭 <b>Building:</b> Scalable full-stack applications and AI-powered tools.</li>
-    <li>🌱 <b>Exploring:</b> System Design, Cloud Architecture, and Open-Source ecosystems.</li>
-    <li>🤝 <b>Open to:</b> Collaborating on hackathons, open-source repositories, and web/AI projects.</li>
-    <li>💬 <b>Ask me about:</b> C, C++, Java, Python, JavaScript, React, and Node.js.</li>
-  </ul>
+
+- 🔭 **Building:** Scalable full-stack applications, autonomous workflows, and AI-powered tools.
+- 🌱 **Exploring:** Distributed systems, cloud deployments, and deep learning architectures.
+- 🤝 **Open to:** Hackathons, open-source collaborations, and impactful engineering projects.
+- 💬 **Ask me about:** `C`, `C++`, `Java`, `Python`, `JavaScript`, `React`, `Node.js`, and `Firebase`.
+
 </details>
 
 ---
 
-## 🛠️ Tech Stack
+## 🏆 Key Milestones & Achievements
+
+| Domain | Highlight |
+| :--- | :--- |
+| 🏆 **Competitive Programming** | **ICPC Amritapuri Regionalist** — Cleared the Online Preliminary Round |
+| 🌟 **Leadership & Community** | **Google Gemini Student Ambassador** & **Open Source Contributor (GSSoC)** |
+| 🧠 **AI & Machine Learning** | Built Trajectory Prediction & Autonomous AI Agent systems |
+| ⚙️ **Automation & DevOps** | Engineered custom CI/CD pipelines & GitHub Actions workflows |
+
+---
+
+## 🛠️ Tech Stack & Proficiency
 
 <details open>
   <summary><b>💻 Click to toggle: Languages, Frameworks & Tools</b></summary>
   <br>
 
-  <h4 align="center">💬 Languages</h4>
-  <p align="center">
-    <img src="https://shields.io"/>
-    <img src="https://shields.io"/>
-    <img src="https://shields.io"/>
-    <img src="https://shields.io"/>
-    <img src="https://shields.io"/>
-    <img src="https://shields.io"/>
-    <img src="https://shields.io"/>
-  </p>
+| Category | Technologies | Focus |
+| :--- | :--- | :--- |
+| **💬 Languages** | `C` • `C++` • `Java` • `Python` • `JavaScript` • `HTML5` • `CSS3` | DSA, Competitive Programming, Scripting & Web |
+| **🚀 Frameworks** | `React` • `Node.js` • `Express.js` | Modern Frontend & RESTful Backend APIs |
+| **⚙️ Cloud & Tools** | `Firebase` • `Git` • `GitHub` • `GitHub Actions` • `VS Code` | Authentication, Hosting, CI/CD & Version Control |
 
-  <h4 align="center">🚀 Frameworks & Libraries</h4>
-  <p align="center">
-    <img src="https://shields.io"/>
-    <img src="https://shields.io"/>
-    <img src="https://shields.io"/>
-  </p>
-
-  <h4 align="center">⚙️ Tools & Platforms</h4>
-  <p align="center">
-    <img src="https://shields.io"/>
-    <img src="https://shields.io"/>
-    <img src="https://shields.io"/>
-    <img src="https://shields.io"/>
-  </p>
 </details>
 
 ---
 
-## 📊 GitHub Analytics & Streak
+## 📊 Coding Focus & Skill Breakdown
 
-<p align="center">
-  <img src="https://demolab.com" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://vercel.app" alt="Contribution Graph" />
-</p>
-
----
-
-## 🏆 Milestones & Highlights
-
-| Category | Achievement / Focus |
-| :--- | :--- |
-| 🏆 **Competitive Programming** | ICPC Amritapuri Regionalist (Cleared Preliminary Round) |
-| 🌟 **Community & Leadership** | Google Gemini Student Ambassador & Open Source Contributor (GSSoC) |
-| 🧠 **AI & Machine Learning** | Building Trajectory Prediction Models & Autonomous AI Agents |
-| 💻 **Full-Stack Engineering** | React, Node.js, Express, Firebase & Cloud Deployments |
+```text
+Full-Stack Development   [██████████████████░░]  90%
+Problem Solving & DSA    [█████████████████░░░]  85%
+Python & AI/ML           [████████████████░░░░]  80%
+System Design & Cloud    [█████████████░░░░░░░]  65%
+Open Source & DevOps     [███████████████░░░░░]  75%
+```
 
 ---
 
-## 🤝 Let's Connect
+## 📂 Featured Work & Repositories
 
-<p align="center">
-  <a href="https://linkedin.com" target="_blank">
-    <img src="https://shields.io"/>
-  </a>
-  <a href="https://instagram.com" target="_blank">
-    <img src="https://shields.io"/>
-  </a>
-  <a href="https://wa.me" target="_blank">
-    <img src="https://shields.io"/>
-  </a>
-  <a href="mailto:rishitedu5@gmail.com" target="_blank">
-    <img src="https://shields.io"/>
-  </a>
-</p>
+<details open>
+  <summary><b>🔥 Click to toggle: Highlighted Projects</b></summary>
+  <br>
+
+| Project | Tech Stack | Description |
+| :--- | :--- | :--- |
+| **[Rish-2006 Profile](https://github.com)** | `Markdown` • `GitHub Actions` | Automated profile configuration and workflow pipelines |
+| **[All Repositories](https://github.com)** | `Python` • `JS` • `C++` • `React` | Explore full-stack apps, ML experiments, and DSA solutions |
+
+</details>
+
+---
+
+## 🤝 Connect With Me
+
+| Platform | Direct Link | Handle / Contact |
+| :--- | :--- | :--- |
+| **💼 LinkedIn** | [Connect on LinkedIn](https://linkedin.com) | `Rishit Dev O` |
+| **📸 Instagram** | [Follow on Instagram](https://instagram.com) | `@rishit_dev.o` |
+| **💬 WhatsApp** | [Message on WhatsApp](https://wa.me) | `+91 63806 11970` |
+| **📧 Gmail** | [Send an Email](mailto:rishitedu5@gmail.com) | `rishitedu5@gmail.com` |
 
 ---
 
 <div align="center">
-  <img src="https://vercel.app" width="100%"/>
-  <br>
-  <b>💡 "The best way to predict the future is to create it."</b>
+
+> 💡 *"The best way to predict the future is to create it."*
+
+**Made with ❤️ by [Rishit Dev O](https://github.com
+
 </div>
-s
