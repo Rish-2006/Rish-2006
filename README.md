@@ -112,6 +112,6 @@ Open Source & DevOps     [███████████████░░░
 
 > 💡 *"The best way to predict the future is to create it."*
 
-**Made with ❤️ by [Rishit Dev O](https://github.com
+**Made with ❤️ by [Rishit Dev O](https://github.com/Rish-2006)
 
 </div>
